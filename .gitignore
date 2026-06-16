@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caldos & Mingaus da Tia Delivery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fafafa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1547592166-23ac45744acd');
+    background-size:cover;
+    background-position:center;
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:15px 30px;
+    border-radius:50px;
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:.3s;
+}
+
+.whatsapp{
+    background:#25D366;
+}
+
+.ifood{
+    background:#EA1D2C;
+}
+
+.instagram{
+    background:#E1306C;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    color:#d62828;
+    font-size:2rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#d62828;
+    margin-bottom:10px;
+}
+
+.price{
+    color:#198754;
+    font-size:1.4rem;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.combo{
+    background:#fff4e5;
+    border-left:6px solid #ff9800;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:15px;
+    height:250px;
+    object-fit:cover;
+}
+
+.cta{
+    background:#d62828;
+    color:white;
+    text-align:center;
+}
+
+.cta h2{
+    margin-bottom:20px;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+
+        <h1>🍲 Caldos & Mingaus da Tia Delivery</h1>
+
+        <p>
+            Os melhores caldos e mingaus de Vitória da Conquista.
+            Entrega rápida, sabor caseiro e qualidade garantida.
+        </p>
+
+        <div class="buttons">
+
+            <a href="https://wa.me/5500000000000" class="btn whatsapp">
+                Pedir no WhatsApp
+            </a>
+
+            <a href="#" class="btn ifood">
+                Ver no iFood
+            </a>
+
+            <a href="#" class="btn instagram">
+                Instagram
+            </a>
+
+        </div>
+
+    </div>
+</header>
+
+<section>
+
+    <div class="section-title">
+        <h2>🔥 Mais Vendidos</h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd">
+
+            <div class="card-content">
+                <h3>Caldo de Calabresa</h3>
+                <p>Cremoso, saboroso e preparado na hora.</p>
+                <div class="price">R$ 16,99</div>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+
+            <div class="card-content">
+                <h3>Caldo de Frango</h3>
+                <p>Frango desfiado com tempero especial.</p>
+                <div class="price">R$ 16,99</div>
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+
+            <div class="card-content">
+                <h3>Mingau Cremoso</h3>
+                <p>Textura perfeita e muito sabor.</p>
+                <div class="price">R$ 12,99</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="section-title">
+        <h2>🎁 Combos Promocionais</h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="card combo">
+
+            <div class="card-content">
+
+                <h3>Combo Casal</h3>
+
+                <p>
+                    1 Caldo de Frango +
+                    1 Caldo de Calabresa
+                </p>
+
+                <div class="price">
+                    R$ 40,27
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="card combo">
+
+            <div class="card-content">
+
+                <h3>Combo Família</h3>
+
+                <p>
+                    4 Caldos + Torradas
+                </p>
+
+                <div class="price">
+                    R$ 59,90
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <div class="section-title">
+        <h2>📸 Nossos Produtos</h2>
+    </div>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd">
+
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+
+        <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f">
+
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <h2>Peça Agora Mesmo</h2>
+
+    <p>
+        Receba nossos caldos e mingaus quentinhos no conforto da sua casa.
+    </p>
+
+    <br>
+
+    <a href="https://wa.me/5500000000000" class="btn whatsapp">
+        Fazer Pedido
+    </a>
+
+</section>
+
+<footer>
+
+    <h3>Caldos & Mingaus da Tia Delivery</h3>
+
+    <p>
+        Atendimento Delivery • Vitória da Conquista - BA
+    </p>
+
+    <br>
+
+    <p>
+        WhatsApp: (77) XXXXX-XXXX
+    </p>
+
+</footer>
+
+</body>
+</html>
